@@ -1,16 +1,16 @@
 Pod::Spec.new do |s|
-  s.name             = "RxSwiftSupplement"
+  s.name = "RxSwiftSupplement"
 
-  s.version          = "5.0.0"
-  s.platform         = :ios, "15.0"
-  s.swift_versions   = ["5.9"]
-  s.requires_arc     = true
+  s.version = "5.0.0"
+  s.platforms = { :ios => "15.0" }
+  s.swift_versions = ["5.9"]
+  s.requires_arc = true
   
-  s.summary          = "RxSwift Supplement"
-  s.homepage         = "https://github.com/CloudlessMoon/RxSwiftSupplement"
-  s.license          = "MIT"
-  s.author           = "CloudlessMoon"
-  s.source           = { :git => "https://github.com/CloudlessMoon/RxSwiftSupplement.git", :tag => s.version.to_s }
+  s.summary = "RxSwift Supplement"
+  s.homepage = "https://github.com/CloudlessMoon/RxSwiftSupplement"
+  s.license = "MIT"
+  s.author = "CloudlessMoon"
+  s.source = { :git => "https://github.com/CloudlessMoon/RxSwiftSupplement.git", :tag => s.version.to_s }
     
   # Core dependency
   s.dependency "ThreadSafe", "~> 2.0"
