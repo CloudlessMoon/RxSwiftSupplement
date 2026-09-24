@@ -2,7 +2,7 @@ Pod::Spec.new do |s|
   s.name = "RxSwiftSupplement"
 
   s.version = "5.0.0"
-  s.platforms = { :ios => "15.0" }
+  s.platforms = { :ios => "17.0" }
   s.swift_versions = ["5.9"]
   s.requires_arc = true
   
