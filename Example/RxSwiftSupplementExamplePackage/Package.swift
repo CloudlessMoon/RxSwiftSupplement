@@ -14,8 +14,8 @@ let package = Package(
     ],
     dependencies: [
         .package(path: "../.."),
-        .package(url: "https://github.com/CloudlessMoon/ThreadSafe", .upToNextMinor(from: "3.0.0")),
-        .package(url: "https://github.com/ReactiveX/RxSwift", .upToNextMinor(from: "6.9.0")),
+        .package(url: "https://github.com/CloudlessMoon/ThreadSafe", .upToNextMajor(from: "3.0.0")),
+        .package(url: "https://github.com/ReactiveX/RxSwift", .upToNextMajor(from: "6.0.0")),
         .package(url: "https://github.com/SimplyDanny/SwiftLintPlugins", .upToNextMinor(from: "0.65.1"))
     ],
     targets: [
