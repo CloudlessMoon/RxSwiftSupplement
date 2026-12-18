@@ -1,0 +1,28 @@
+// swift-tools-version:5.9
+import PackageDescription
+
+// 示例工程的壳包：把 Example 直接 import 的依赖收拢成一个静态产品，target 只链接它（做法同 rm-shared-kit/Example）。
+// 外部依赖的版本沿用原 Podfile.lock 的。
+let package = Package(
+    name: "RxSwiftSupplementExamplePackage",
+    platforms: [
+        .iOS(.v17),
+        .macCatalyst(.v17)
+    ],
+    products: [
+        .library(name: "RxSwiftSupplementExampleDeps", type: .static, targets: ["Default"])
+    ],
+    dependencies: [
+        .package(path: "../.."),
+        .package(url: "https://github.com/CloudlessMoon/ThreadSafe", .upToNextMinor(from: "2.0.0")),
+        .package(url: "https://github.com/ReactiveX/RxSwift", .upToNextMinor(from: "6.9.0"))
+    ],
+    targets: [
+        .target(name: "Default", dependencies: [
+            .product(name: "RxSwiftSupplement", package: "RxSwiftSupplement"),
+            .product(name: "ThreadSafe", package: "ThreadSafe"),
+            .product(name: "RxSwift", package: "RxSwift"),
+            .product(name: "RxRelay", package: "RxSwift")
+        ])
+    ]
+)

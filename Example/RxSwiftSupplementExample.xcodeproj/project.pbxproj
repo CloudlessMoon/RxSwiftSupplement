@@ -12,12 +12,10 @@
 		7AE9738D2BD5F14F003CF880 /* ExampleViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AE9738A2BD5F14F003CF880 /* ExampleViewController.swift */; };
 		7AE9738E2BD5F14F003CF880 /* ExampleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AE9738B2BD5F14F003CF880 /* ExampleView.swift */; };
 		7AE9738F2BD5F14F003CF880 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AE9738C2BD5F14F003CF880 /* AppDelegate.swift */; };
-		F5BF4962624E1AA78499715D /* Pods_RxSwiftSupplementExample.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 162DCFF32159253A918E9387 /* Pods_RxSwiftSupplementExample.framework */; };
+		FB073FC3C65C02FE0DB9477B /* RxSwiftSupplementExampleDeps in Frameworks */ = {isa = PBXBuildFile; productRef = 8F75F2FD43D654D44A709220 /* RxSwiftSupplementExampleDeps */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		162DCFF32159253A918E9387 /* Pods_RxSwiftSupplementExample.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_RxSwiftSupplementExample.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		47C32BA5A4E89F9C24F12CFC /* Pods-RxSwiftSupplementExample.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-RxSwiftSupplementExample.debug.xcconfig"; path = "Target Support Files/Pods-RxSwiftSupplementExample/Pods-RxSwiftSupplementExample.debug.xcconfig"; sourceTree = "<group>"; };
 		7AE973722BD5EF63003CF880 /* RxSwiftSupplementExample.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RxSwiftSupplementExample.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		7AE9737E2BD5EF64003CF880 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		7AE973812BD5EF64003CF880 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
@@ -25,7 +23,6 @@
 		7AE9738A2BD5F14F003CF880 /* ExampleViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ExampleViewController.swift; sourceTree = "<group>"; };
 		7AE9738B2BD5F14F003CF880 /* ExampleView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ExampleView.swift; sourceTree = "<group>"; };
 		7AE9738C2BD5F14F003CF880 /* AppDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		7FC62C8157A005663BE12B07 /* Pods-RxSwiftSupplementExample.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-RxSwiftSupplementExample.release.xcconfig"; path = "Target Support Files/Pods-RxSwiftSupplementExample/Pods-RxSwiftSupplementExample.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -33,29 +30,18 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				F5BF4962624E1AA78499715D /* Pods_RxSwiftSupplementExample.framework in Frameworks */,
+				FB073FC3C65C02FE0DB9477B /* RxSwiftSupplementExampleDeps in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		71DFDF92389AC405D6C0F3DA /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				47C32BA5A4E89F9C24F12CFC /* Pods-RxSwiftSupplementExample.debug.xcconfig */,
-				7FC62C8157A005663BE12B07 /* Pods-RxSwiftSupplementExample.release.xcconfig */,
-			);
-			path = Pods;
-			sourceTree = "<group>";
-		};
 		7AE973692BD5EF63003CF880 = {
 			isa = PBXGroup;
 			children = (
 				7AE973742BD5EF63003CF880 /* RxSwiftSupplementExample */,
 				7AE973732BD5EF63003CF880 /* Products */,
-				71DFDF92389AC405D6C0F3DA /* Pods */,
-				C7667A974E7C775D00A4A19B /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -88,14 +74,6 @@
 			path = Sources;
 			sourceTree = "<group>";
 		};
-		C7667A974E7C775D00A4A19B /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				162DCFF32159253A918E9387 /* Pods_RxSwiftSupplementExample.framework */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -103,18 +81,18 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 7AE973862BD5EF64003CF880 /* Build configuration list for PBXNativeTarget "RxSwiftSupplementExample" */;
 			buildPhases = (
-				52171B4E9B8B0DD362D95195 /* [CP] Check Pods Manifest.lock */,
 				7AE9736E2BD5EF63003CF880 /* Sources */,
 				7AE9736F2BD5EF63003CF880 /* Frameworks */,
 				7AE973702BD5EF63003CF880 /* Resources */,
-				7AC5A29D2C08517D00B83D24 /* ShellScript */,
-				3A413BC3B9B326148CB4657B /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			name = RxSwiftSupplementExample;
+			packageProductDependencies = (
+				8F75F2FD43D654D44A709220 /* RxSwiftSupplementExampleDeps */,
+			);
 			productName = RxSwiftSupplementExample;
 			productReference = 7AE973722BD5EF63003CF880 /* RxSwiftSupplementExample.app */;
 			productType = "com.apple.product-type.application";
@@ -143,6 +121,9 @@
 				Base,
 			);
 			mainGroup = 7AE973692BD5EF63003CF880;
+			packageReferences = (
+				49B79ACBA90C64A0AE1B3AD6 /* XCLocalSwiftPackageReference "RxSwiftSupplementExamplePackage" */,
+			);
 			productRefGroup = 7AE973732BD5EF63003CF880 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -163,69 +144,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
-
-/* Begin PBXShellScriptBuildPhase section */
-		3A413BC3B9B326148CB4657B /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-RxSwiftSupplementExample/Pods-RxSwiftSupplementExample-resources-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			inputPaths = (
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-RxSwiftSupplementExample/Pods-RxSwiftSupplementExample-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-RxSwiftSupplementExample/Pods-RxSwiftSupplementExample-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		52171B4E9B8B0DD362D95195 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-RxSwiftSupplementExample-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		7AC5A29D2C08517D00B83D24 /* ShellScript */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-			);
-			outputFileListPaths = (
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "${PODS_ROOT}/SwiftLint/swiftlint --strict\n";
-		};
-/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		7AE9736E2BD5EF63003CF880 /* Sources */ = {
@@ -304,7 +222,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -361,7 +279,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
@@ -373,7 +291,6 @@
 		};
 		7AE973872BD5EF64003CF880 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 47C32BA5A4E89F9C24F12CFC /* Pods-RxSwiftSupplementExample.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -403,7 +320,6 @@
 		};
 		7AE973882BD5EF64003CF880 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 7FC62C8157A005663BE12B07 /* Pods-RxSwiftSupplementExample.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -453,6 +369,21 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		49B79ACBA90C64A0AE1B3AD6 /* XCLocalSwiftPackageReference "RxSwiftSupplementExamplePackage" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = RxSwiftSupplementExamplePackage;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8F75F2FD43D654D44A709220 /* RxSwiftSupplementExampleDeps */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49B79ACBA90C64A0AE1B3AD6 /* XCLocalSwiftPackageReference "RxSwiftSupplementExamplePackage" */;
+			productName = RxSwiftSupplementExampleDeps;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 7AE9736A2BD5EF63003CF880 /* Project object */;
 }
