@@ -1,4 +1,4 @@
-// swift-tools-version:5.9
+// swift-tools-version:6.4
 
 import PackageDescription
 
@@ -27,5 +27,5 @@ let package = Package(
             ],
             path: "Sources")
     ],
-    swiftLanguageVersions: [.v5]
+    swiftLanguageModes: [.v5]
 )

@@ -1,4 +1,4 @@
-// swift-tools-version:5.9
+// swift-tools-version:6.4
 import PackageDescription
 
 // 示例工程的壳包：把 Example 直接 import 的依赖收拢成一个静态产品，target 只链接它（做法同 rm-shared-kit/Example）。
@@ -10,12 +10,13 @@ let package = Package(
         .macCatalyst(.v17)
     ],
     products: [
-        .library(name: "RxSwiftSupplementExampleDeps", type: .static, targets: ["Default"])
+        .library(name: "RxSwiftSupplementExampleDeps", type: .static, targets: ["Default", "Debug"])
     ],
     dependencies: [
         .package(path: "../.."),
         .package(url: "https://github.com/CloudlessMoon/ThreadSafe", .upToNextMinor(from: "2.0.0")),
-        .package(url: "https://github.com/ReactiveX/RxSwift", .upToNextMinor(from: "6.9.0"))
+        .package(url: "https://github.com/ReactiveX/RxSwift", .upToNextMinor(from: "6.9.0")),
+        .package(url: "https://github.com/SimplyDanny/SwiftLintPlugins", .upToNextMinor(from: "0.65.1"))
     ],
     targets: [
         .target(name: "Default", dependencies: [
@@ -23,6 +24,13 @@ let package = Package(
             .product(name: "ThreadSafe", package: "ThreadSafe"),
             .product(name: "RxSwift", package: "RxSwift"),
             .product(name: "RxRelay", package: "RxSwift")
-        ])
+        ]),
+        .target(
+            name: "Debug",
+            dependencies: [],
+            plugins: [
+                .plugin(name: "SwiftLintBuildToolPlugin", package: "SwiftLintPlugins")
+            ]
+        )
     ]
 )
