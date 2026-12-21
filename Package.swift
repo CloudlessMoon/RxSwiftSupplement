@@ -32,6 +32,15 @@ let package = Package(
     ],
     targets: [
         .target(
+            name: "RxSwiftSupplement",
+            dependencies: [
+                .target(name: "RxSwiftSupplementCore"),
+                .target(name: "RxSwiftSupplementPropertyWrapper"),
+                .target(name: "RxSwiftSupplementDisposeBag")
+            ],
+            path: "Sources/RxSwiftSupplement"
+        ),
+        .target(
             name: "RxSwiftSupplementCore",
             dependencies: [],
             path: "Sources/Core"
@@ -54,15 +63,6 @@ let package = Package(
             ],
             path: "Sources/DisposeBag"
         ),
-        .target(
-            name: "RxSwiftSupplement",
-            dependencies: [
-                .target(name: "RxSwiftSupplementCore"),
-                .target(name: "RxSwiftSupplementPropertyWrapper"),
-                .target(name: "RxSwiftSupplementDisposeBag")
-            ],
-            path: "Sources/RxSwiftSupplement"
-        )
     ],
     swiftLanguageModes: [.v5]
 )
