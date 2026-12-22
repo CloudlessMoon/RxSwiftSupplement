@@ -19,11 +19,11 @@ let package = Package(
         ),
         .library(
             name: "RxSwiftSupplementPropertyWrapper",
-            targets: ["RxSwiftSupplementCore", "RxSwiftSupplementPropertyWrapper"]
+            targets: ["RxSwiftSupplementPropertyWrapper"]
         ),
         .library(
             name: "RxSwiftSupplementDisposeBag",
-            targets: ["RxSwiftSupplementCore", "RxSwiftSupplementDisposeBag"]
+            targets: ["RxSwiftSupplementDisposeBag"]
         )
     ],
     dependencies: [
