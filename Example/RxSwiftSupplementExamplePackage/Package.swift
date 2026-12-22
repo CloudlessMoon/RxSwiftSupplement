@@ -21,6 +21,8 @@ let package = Package(
     targets: [
         .target(name: "Default", dependencies: [
             .product(name: "RxSwiftSupplement", package: "RxSwiftSupplement"),
+            .product(name: "RxSwiftSupplementPropertyWrapper", package: "RxSwiftSupplement"),
+            .product(name: "RxSwiftSupplementDisposeBag", package: "RxSwiftSupplement"),
             .product(name: "ThreadSafe", package: "ThreadSafe"),
             .product(name: "RxSwift", package: "RxSwift"),
             .product(name: "RxRelay", package: "RxSwift")

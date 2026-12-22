@@ -8,6 +8,7 @@
 import UIKit
 import RxSwiftSupplement
 import RxSwift
+import RxSwiftSupplementPropertyWrapper
 
 class ExampleView: UIView {
     

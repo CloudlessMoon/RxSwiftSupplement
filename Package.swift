@@ -34,11 +34,9 @@ let package = Package(
         .target(
             name: "RxSwiftSupplement",
             dependencies: [
-                .target(name: "RxSwiftSupplementCore"),
-                .target(name: "RxSwiftSupplementPropertyWrapper"),
-                .target(name: "RxSwiftSupplementDisposeBag")
+                .target(name: "RxSwiftSupplementCore")
             ],
-            path: "Sources/RxSwiftSupplement"
+            path: "Sources/Umbrella"
         ),
         .target(
             name: "RxSwiftSupplementCore",

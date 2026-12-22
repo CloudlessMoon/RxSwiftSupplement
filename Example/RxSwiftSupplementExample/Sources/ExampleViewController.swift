@@ -9,6 +9,8 @@ import UIKit
 import RxSwiftSupplement
 import RxSwift
 import ThreadSafe
+import RxSwiftSupplementDisposeBag
+import RxSwiftSupplementPropertyWrapper
 
 class ExampleViewController: UIViewController {
     
