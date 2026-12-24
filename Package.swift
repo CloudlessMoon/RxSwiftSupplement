@@ -27,7 +27,7 @@ let package = Package(
         )
     ],
     dependencies: [
-        .package(url: "https://github.com/CloudlessMoon/ThreadSafe", .upToNextMajor(from: "3.0.0")),
+        .package(url: "https://github.com/CloudlessMoon/ThreadSafe", .upToNextMajor(from: "3.0.00000")),
         .package(url: "https://github.com/ReactiveX/RxSwift", .upToNextMajor(from: "6.10.2"))
     ],
     targets: [
